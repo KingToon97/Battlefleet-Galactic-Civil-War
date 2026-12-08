@@ -1,0 +1,371 @@
+<?xml version='1.0' encoding='utf-8'?>
+<catalogue revision="2" battleScribeVersion="2.03" authorName="Battlefleet Galactic Civil War" id="afe8-b175-86ca-8e61" name="Rebel Alliance" gameSystemId="9d93-adaa-00ab-df9d" gameSystemRevision="2" library="false" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <selectionEntries>
+    <selectionEntry id="e1b7-6b08-33d6-096a" name="CR90" hidden="false" collective="false" type="unit" import="true">
+      <costs>
+        <cost name="Credits" typeId="5a6f-5c66-b6e4-1b1e" value="50" />
+      </costs>
+      <categoryLinks>
+        <categoryLink id="a2ad-32f0-9320-035d" name="Warship" targetId="4946-8973-dad5-c37f" primary="true" />
+      </categoryLinks>
+      <profiles>
+        <profile id="2705-4ef0-1db7-a623" name="CR90" hidden="false" typeId="d8a6-74ea-2e73-95fe" typeName="Warship">
+          <characteristics>
+            <characteristic name="BS" typeId="a14c-04db-c313-3187">3+</characteristic>
+            <characteristic name="M" typeId="323a-dac8-e767-56d4">12"</characteristic>
+            <characteristic name="Prow" typeId="03b2-298c-c3e5-7bd6">8</characteristic>
+            <characteristic name="Side" typeId="0913-bdf5-d5df-ed5d">8</characteristic>
+            <characteristic name="Stern" typeId="f307-b36b-18cf-8339">7</characteristic>
+            <characteristic name="Turn" typeId="3bbb-7c4d-8a87-9c34">90°</characteristic>
+            <characteristic name="S" typeId="5164-8b0d-c5ad-ed31">1</characteristic>
+            <characteristic name="HP" typeId="0619-4afa-2db6-ee9f">3</characteristic>
+            <characteristic name="Hangars" typeId="786e-e423-004f-7457">0</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="0d03-76f0-3c03-2de4" name="Light Turbolaser ×2" hidden="false" targetId="a6aa-7b47-2411-12de" type="profile" />
+        <infoLink id="83a0-f7ab-4534-cb22" name="Point Defence Battery ×2" hidden="false" targetId="172f-05ad-253b-888f" type="profile" />
+        <infoLink id="406e-79dc-09c3-bed7" name="Point Defence" hidden="false" targetId="ee71-1ac3-94ea-c38b" type="rule" />
+      </infoLinks>
+      <rules>
+        <rule id="fa3c-3a1b-fac3-47f7" name="Fixed armament" hidden="false">
+          <description>Light Turbolaser ×2; Point Defence Battery ×2. Firing arcs unspecified.</description>
+        </rule>
+        <rule id="77bb-1977-cf29-5033" name="Blockade Runner" hidden="false">
+          <description>+2 inches movement when attempting to disengage.</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="ae5f-b8ad-49f9-5694" name="Hammerhead" hidden="false" collective="false" type="unit" import="true">
+      <costs>
+        <cost name="Credits" typeId="5a6f-5c66-b6e4-1b1e" value="75" />
+      </costs>
+      <categoryLinks>
+        <categoryLink id="0d1b-e051-22ea-0977" name="Warship" targetId="4946-8973-dad5-c37f" primary="true" />
+      </categoryLinks>
+      <profiles>
+        <profile id="dac7-eff5-bfb4-1845" name="Hammerhead" hidden="false" typeId="d8a6-74ea-2e73-95fe" typeName="Warship">
+          <characteristics>
+            <characteristic name="BS" typeId="a14c-04db-c313-3187">4+</characteristic>
+            <characteristic name="M" typeId="323a-dac8-e767-56d4">10"</characteristic>
+            <characteristic name="Prow" typeId="03b2-298c-c3e5-7bd6">10</characteristic>
+            <characteristic name="Side" typeId="0913-bdf5-d5df-ed5d">8</characteristic>
+            <characteristic name="Stern" typeId="f307-b36b-18cf-8339">7</characteristic>
+            <characteristic name="Turn" typeId="3bbb-7c4d-8a87-9c34">90°</characteristic>
+            <characteristic name="S" typeId="5164-8b0d-c5ad-ed31">1</characteristic>
+            <characteristic name="HP" typeId="0619-4afa-2db6-ee9f">4</characteristic>
+            <characteristic name="Hangars" typeId="786e-e423-004f-7457">0</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="c4f1-8cb9-b530-ee2d" name="Light Turbolaser ×1" hidden="false" targetId="a6aa-7b47-2411-12de" type="profile" />
+        <infoLink id="f805-1483-6150-26db" name="Proton Torpedo ×2" hidden="false" targetId="ef09-a822-a100-d583" type="profile" />
+        <infoLink id="b965-9da1-ded6-6bc1" name="Point Defence Battery ×2" hidden="false" targetId="172f-05ad-253b-888f" type="profile" />
+        <infoLink id="88b2-91c6-d134-7a62" name="Ordnance" hidden="false" targetId="6b99-7788-825e-9b2b" type="rule" />
+        <infoLink id="563c-0d23-dc69-c0d2" name="Point Defence" hidden="false" targetId="ee71-1ac3-94ea-c38b" type="rule" />
+        <infoLink id="10f9-04e0-f382-dc53" name="Reload" hidden="false" targetId="2c41-62dc-59a1-c293" type="rule" />
+      </infoLinks>
+      <rules>
+        <rule id="e558-6cca-9320-40c5" name="Fixed armament" hidden="false">
+          <description>Light Turbolaser ×1; Proton Torpedo ×2; Point Defence Battery ×2. Firing arcs unspecified.</description>
+        </rule>
+        <rule id="91db-7899-4d32-a1ec" name="Reinforced Prow" hidden="false">
+          <description>+2 ramming damage.</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="359a-cb2b-141f-9f86" name="Nebulon-B" hidden="false" collective="false" type="unit" import="true">
+      <costs>
+        <cost name="Credits" typeId="5a6f-5c66-b6e4-1b1e" value="100" />
+      </costs>
+      <categoryLinks>
+        <categoryLink id="5798-05c1-1e7e-5683" name="Warship" targetId="4946-8973-dad5-c37f" primary="true" />
+      </categoryLinks>
+      <profiles>
+        <profile id="3dc4-f51f-e9c7-e1c4" name="Nebulon-B" hidden="false" typeId="d8a6-74ea-2e73-95fe" typeName="Warship">
+          <characteristics>
+            <characteristic name="BS" typeId="a14c-04db-c313-3187">4+</characteristic>
+            <characteristic name="M" typeId="323a-dac8-e767-56d4">10"</characteristic>
+            <characteristic name="Prow" typeId="03b2-298c-c3e5-7bd6">9</characteristic>
+            <characteristic name="Side" typeId="0913-bdf5-d5df-ed5d">8</characteristic>
+            <characteristic name="Stern" typeId="f307-b36b-18cf-8339">8</characteristic>
+            <characteristic name="Turn" typeId="3bbb-7c4d-8a87-9c34">90°</characteristic>
+            <characteristic name="S" typeId="5164-8b0d-c5ad-ed31">2</characteristic>
+            <characteristic name="HP" typeId="0619-4afa-2db6-ee9f">5</characteristic>
+            <characteristic name="Hangars" typeId="786e-e423-004f-7457">0</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="3b10-df74-2a78-291b" name="Turbolaser ×2" hidden="false" targetId="ec2c-695f-e9fe-0eaf" type="profile" />
+        <infoLink id="eb66-5da4-b67f-9ad1" name="Point Defence Battery ×4" hidden="false" targetId="172f-05ad-253b-888f" type="profile" />
+        <infoLink id="10cf-7d93-6747-a49a" name="Point Defence" hidden="false" targetId="ee71-1ac3-94ea-c38b" type="rule" />
+      </infoLinks>
+      <rules>
+        <rule id="58d5-9a52-eacb-7158" name="Fixed armament" hidden="false">
+          <description>Turbolaser ×2; Point Defence Battery ×4. Firing arcs unspecified.</description>
+        </rule>
+        <rule id="38a1-2a3e-734c-5b36" name="Escort Vessel" hidden="false">
+          <description>may use point defence to protect friendly ships within 6 inches.</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="84cf-f634-d9fe-b2a5" name="MC35" hidden="false" collective="false" type="unit" import="true">
+      <costs>
+        <cost name="Credits" typeId="5a6f-5c66-b6e4-1b1e" value="150" />
+      </costs>
+      <categoryLinks>
+        <categoryLink id="72a7-e458-2cb3-88cc" name="Warship" targetId="4946-8973-dad5-c37f" primary="true" />
+      </categoryLinks>
+      <profiles>
+        <profile id="db33-7887-ec68-7a6d" name="MC35" hidden="false" typeId="d8a6-74ea-2e73-95fe" typeName="Warship">
+          <characteristics>
+            <characteristic name="BS" typeId="a14c-04db-c313-3187">3+</characteristic>
+            <characteristic name="M" typeId="323a-dac8-e767-56d4">10"</characteristic>
+            <characteristic name="Prow" typeId="03b2-298c-c3e5-7bd6">9</characteristic>
+            <characteristic name="Side" typeId="0913-bdf5-d5df-ed5d">9</characteristic>
+            <characteristic name="Stern" typeId="f307-b36b-18cf-8339">9</characteristic>
+            <characteristic name="Turn" typeId="3bbb-7c4d-8a87-9c34">90°</characteristic>
+            <characteristic name="S" typeId="5164-8b0d-c5ad-ed31">2</characteristic>
+            <characteristic name="HP" typeId="0619-4afa-2db6-ee9f">8</characteristic>
+            <characteristic name="Hangars" typeId="786e-e423-004f-7457">2</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="f696-cb20-d2de-f4a1" name="Turbolaser ×2" hidden="false" targetId="ec2c-695f-e9fe-0eaf" type="profile" />
+        <infoLink id="9469-d602-72b5-a6cd" name="Proton Torpedo ×2" hidden="false" targetId="ef09-a822-a100-d583" type="profile" />
+        <infoLink id="66cd-f6f6-1344-39c1" name="Point Defence Battery ×4" hidden="false" targetId="172f-05ad-253b-888f" type="profile" />
+        <infoLink id="f1d6-1b38-2e9c-2d1e" name="Ordnance" hidden="false" targetId="6b99-7788-825e-9b2b" type="rule" />
+        <infoLink id="dcca-a3e6-0f9f-7e4d" name="Point Defence" hidden="false" targetId="ee71-1ac3-94ea-c38b" type="rule" />
+        <infoLink id="d69d-9bb4-b2ef-4e71" name="Reload" hidden="false" targetId="2c41-62dc-59a1-c293" type="rule" />
+      </infoLinks>
+      <rules>
+        <rule id="4f13-1db2-c58d-045b" name="Fixed armament" hidden="false">
+          <description>Turbolaser ×2; Proton Torpedo ×2; Point Defence Battery ×4. Firing arcs unspecified.</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="538d-da89-70cf-15ba" name="MC75" hidden="false" collective="false" type="unit" import="true">
+      <costs>
+        <cost name="Credits" typeId="5a6f-5c66-b6e4-1b1e" value="250" />
+      </costs>
+      <categoryLinks>
+        <categoryLink id="aa9b-6232-c781-151f" name="Warship" targetId="4946-8973-dad5-c37f" primary="true" />
+      </categoryLinks>
+      <profiles>
+        <profile id="bd45-f21b-02e4-20f6" name="MC75" hidden="false" typeId="d8a6-74ea-2e73-95fe" typeName="Warship">
+          <characteristics>
+            <characteristic name="BS" typeId="a14c-04db-c313-3187">4+</characteristic>
+            <characteristic name="M" typeId="323a-dac8-e767-56d4">8"</characteristic>
+            <characteristic name="Prow" typeId="03b2-298c-c3e5-7bd6">10</characteristic>
+            <characteristic name="Side" typeId="0913-bdf5-d5df-ed5d">10</characteristic>
+            <characteristic name="Stern" typeId="f307-b36b-18cf-8339">9</characteristic>
+            <characteristic name="Turn" typeId="3bbb-7c4d-8a87-9c34">90°</characteristic>
+            <characteristic name="S" typeId="5164-8b0d-c5ad-ed31">3</characteristic>
+            <characteristic name="HP" typeId="0619-4afa-2db6-ee9f">10</characteristic>
+            <characteristic name="Hangars" typeId="786e-e423-004f-7457">2</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="6aab-216d-c431-b726" name="Turbolaser ×4" hidden="false" targetId="ec2c-695f-e9fe-0eaf" type="profile" />
+        <infoLink id="7bda-9ded-f6d9-5061" name="Heavy Turbolaser ×2" hidden="false" targetId="f873-28a5-2467-5e37" type="profile" />
+        <infoLink id="305c-3a93-2b5e-8d7c" name="Ion Cannon ×2" hidden="false" targetId="2268-061b-ad46-cec5" type="profile" />
+        <infoLink id="cb24-fbcf-0157-6bd6" name="Proton Torpedo ×2" hidden="false" targetId="ef09-a822-a100-d583" type="profile" />
+        <infoLink id="b945-b51a-c632-fede" name="Point Defence Battery ×6" hidden="false" targetId="172f-05ad-253b-888f" type="profile" />
+        <infoLink id="6817-7ed5-00ea-2abb" name="Ion" hidden="false" targetId="ab95-52fa-9bca-4d88" type="rule" />
+        <infoLink id="b9d9-87be-05e2-edab" name="Ordnance" hidden="false" targetId="6b99-7788-825e-9b2b" type="rule" />
+        <infoLink id="72d9-84b0-89ed-cf74" name="Point Defence" hidden="false" targetId="ee71-1ac3-94ea-c38b" type="rule" />
+        <infoLink id="a5f8-d101-e8db-3fc6" name="Reload" hidden="false" targetId="2c41-62dc-59a1-c293" type="rule" />
+      </infoLinks>
+      <rules>
+        <rule id="3e5f-30e5-07e8-6e27" name="Fixed armament" hidden="false">
+          <description>Turbolaser ×4; Heavy Turbolaser ×2; Ion Cannon ×2; Proton Torpedo ×2; Point Defence Battery ×6. Firing arcs unspecified.</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="0ab6-2de8-ac5a-3b36" name="MC80" hidden="false" collective="false" type="unit" import="true">
+      <costs>
+        <cost name="Credits" typeId="5a6f-5c66-b6e4-1b1e" value="350" />
+      </costs>
+      <categoryLinks>
+        <categoryLink id="98bb-e646-f98c-03ab" name="Warship" targetId="4946-8973-dad5-c37f" primary="true" />
+      </categoryLinks>
+      <profiles>
+        <profile id="7ded-16ba-dd35-0930" name="MC80" hidden="false" typeId="d8a6-74ea-2e73-95fe" typeName="Warship">
+          <characteristics>
+            <characteristic name="BS" typeId="a14c-04db-c313-3187">4+</characteristic>
+            <characteristic name="M" typeId="323a-dac8-e767-56d4">10"</characteristic>
+            <characteristic name="Prow" typeId="03b2-298c-c3e5-7bd6">11</characteristic>
+            <characteristic name="Side" typeId="0913-bdf5-d5df-ed5d">11</characteristic>
+            <characteristic name="Stern" typeId="f307-b36b-18cf-8339">10</characteristic>
+            <characteristic name="Turn" typeId="3bbb-7c4d-8a87-9c34">90°</characteristic>
+            <characteristic name="S" typeId="5164-8b0d-c5ad-ed31">4</characteristic>
+            <characteristic name="HP" typeId="0619-4afa-2db6-ee9f">12</characteristic>
+            <characteristic name="Hangars" typeId="786e-e423-004f-7457">4</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="43ec-3ed3-be19-903b" name="Turbolaser ×4" hidden="false" targetId="ec2c-695f-e9fe-0eaf" type="profile" />
+        <infoLink id="ff2b-fa40-8918-f85a" name="Heavy Turbolaser ×2" hidden="false" targetId="f873-28a5-2467-5e37" type="profile" />
+        <infoLink id="e0da-abd6-e052-0808" name="Ion Cannon ×4" hidden="false" targetId="2268-061b-ad46-cec5" type="profile" />
+        <infoLink id="ced0-4d05-0906-f6c3" name="Heavy Ion Cannon ×2" hidden="false" targetId="b410-ce53-f0b3-66d4" type="profile" />
+        <infoLink id="e019-4353-3597-97b2" name="Point Defence Battery ×8" hidden="false" targetId="172f-05ad-253b-888f" type="profile" />
+        <infoLink id="e403-fb60-fcda-78aa" name="Ion" hidden="false" targetId="ab95-52fa-9bca-4d88" type="rule" />
+        <infoLink id="8b7b-ba5c-2f4b-7cd1" name="Point Defence" hidden="false" targetId="ee71-1ac3-94ea-c38b" type="rule" />
+      </infoLinks>
+      <rules>
+        <rule id="05bf-4779-0324-a1be" name="Fixed armament" hidden="false">
+          <description>Turbolaser ×4; Heavy Turbolaser ×2; Ion Cannon ×4; Heavy Ion Cannon ×2; Point Defence Battery ×8. Firing arcs unspecified.</description>
+        </rule>
+        <rule id="1a75-a50a-356a-efe5" name="Redundant Shield Generators" hidden="false">
+          <description>regenerate one additional shield point per combat round.</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="7f5d-2603-16e1-db52" name="X-Wing Squadron" hidden="false" collective="false" type="unit" import="true">
+      <costs>
+        <cost name="Credits" typeId="5a6f-5c66-b6e4-1b1e" value="35" />
+      </costs>
+      <categoryLinks>
+        <categoryLink id="e8e1-44de-33d1-8e5a" name="Squadron" targetId="5d84-1931-7f10-da7d" primary="true" />
+      </categoryLinks>
+      <profiles>
+        <profile id="90fd-9604-f966-8b2d" name="X-Wing Squadron" hidden="false" typeId="8a9a-7c4a-9173-30ea" typeName="Squadron">
+          <characteristics>
+            <characteristic name="BS" typeId="c27c-6e05-abb2-e4a3">3+</characteristic>
+            <characteristic name="M" typeId="0276-3b84-06bd-6fcb">16"</characteristic>
+            <characteristic name="AV" typeId="0b6c-6226-9918-eadb">6</characteristic>
+            <characteristic name="Turn" typeId="b744-ce00-366b-9123">360°</characteristic>
+            <characteristic name="S" typeId="4b82-8e07-5ec0-e40f">1</characteristic>
+            <characteristic name="HP" typeId="24af-4f6a-7d0a-0fc5">3</characteristic>
+            <characteristic name="Hangar slots used" typeId="9b22-c2d8-6ae4-2992">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="683d-3a7a-4c05-707c" name="Laser Cannon ×2" hidden="false" targetId="c4b0-9b6e-ab59-04d5" type="profile" />
+        <infoLink id="4e20-acd3-ff03-4a54" name="Proton Torpedo ×1" hidden="false" targetId="ef09-a822-a100-d583" type="profile" />
+        <infoLink id="8c15-da95-ecac-212b" name="Ordnance" hidden="false" targetId="6b99-7788-825e-9b2b" type="rule" />
+        <infoLink id="a698-b25b-a144-f243" name="Reload" hidden="false" targetId="2c41-62dc-59a1-c293" type="rule" />
+      </infoLinks>
+      <rules>
+        <rule id="6509-1e6e-7026-749e" name="Fixed armament" hidden="false">
+          <description>Laser Cannon ×2; Proton Torpedo ×1. Firing arcs unspecified.</description>
+        </rule>
+        <rule id="da28-07f1-b20c-d4d5" name="Strategic travel" hidden="false">
+          <description>May travel independently along hyperlanes.</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="401a-c6ec-c0c9-221e" name="Y-Wing Squadron" hidden="false" collective="false" type="unit" import="true">
+      <costs>
+        <cost name="Credits" typeId="5a6f-5c66-b6e4-1b1e" value="40" />
+      </costs>
+      <categoryLinks>
+        <categoryLink id="ae84-0267-2046-58a2" name="Squadron" targetId="5d84-1931-7f10-da7d" primary="true" />
+      </categoryLinks>
+      <profiles>
+        <profile id="74c0-8275-cb90-0b55" name="Y-Wing Squadron" hidden="false" typeId="8a9a-7c4a-9173-30ea" typeName="Squadron">
+          <characteristics>
+            <characteristic name="BS" typeId="c27c-6e05-abb2-e4a3">4+</characteristic>
+            <characteristic name="M" typeId="0276-3b84-06bd-6fcb">12"</characteristic>
+            <characteristic name="AV" typeId="0b6c-6226-9918-eadb">6</characteristic>
+            <characteristic name="Turn" typeId="b744-ce00-366b-9123">360°</characteristic>
+            <characteristic name="S" typeId="4b82-8e07-5ec0-e40f">1</characteristic>
+            <characteristic name="HP" typeId="24af-4f6a-7d0a-0fc5">4</characteristic>
+            <characteristic name="Hangar slots used" typeId="9b22-c2d8-6ae4-2992">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="9f29-0a7e-996f-ec82" name="Laser Cannon ×1" hidden="false" targetId="c4b0-9b6e-ab59-04d5" type="profile" />
+        <infoLink id="be81-cfb0-166b-0f15" name="Proton Torpedo ×2" hidden="false" targetId="ef09-a822-a100-d583" type="profile" />
+        <infoLink id="a30b-e02f-caa8-b4ed" name="Ordnance" hidden="false" targetId="6b99-7788-825e-9b2b" type="rule" />
+        <infoLink id="fdcb-5af6-3696-0d5b" name="Reload" hidden="false" targetId="2c41-62dc-59a1-c293" type="rule" />
+      </infoLinks>
+      <rules>
+        <rule id="eb65-8db0-0157-2fab" name="Fixed armament" hidden="false">
+          <description>Laser Cannon ×1; Proton Torpedo ×2. Firing arcs unspecified.</description>
+        </rule>
+        <rule id="8728-b4aa-ed70-2f5f" name="Strategic travel" hidden="false">
+          <description>May travel independently along hyperlanes.</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="add8-f2d7-91e8-7db9" name="B-Wing Squadron" hidden="false" collective="false" type="unit" import="true">
+      <costs>
+        <cost name="Credits" typeId="5a6f-5c66-b6e4-1b1e" value="50" />
+      </costs>
+      <categoryLinks>
+        <categoryLink id="e61c-f1c4-b047-3fca" name="Squadron" targetId="5d84-1931-7f10-da7d" primary="true" />
+      </categoryLinks>
+      <profiles>
+        <profile id="2868-14ec-6a51-4805" name="B-Wing Squadron" hidden="false" typeId="8a9a-7c4a-9173-30ea" typeName="Squadron">
+          <characteristics>
+            <characteristic name="BS" typeId="c27c-6e05-abb2-e4a3">3+</characteristic>
+            <characteristic name="M" typeId="0276-3b84-06bd-6fcb">10"</characteristic>
+            <characteristic name="AV" typeId="0b6c-6226-9918-eadb">7</characteristic>
+            <characteristic name="Turn" typeId="b744-ce00-366b-9123">360°</characteristic>
+            <characteristic name="S" typeId="4b82-8e07-5ec0-e40f">2</characteristic>
+            <characteristic name="HP" typeId="24af-4f6a-7d0a-0fc5">4</characteristic>
+            <characteristic name="Hangar slots used" typeId="9b22-c2d8-6ae4-2992">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="1236-73c7-b099-54f8" name="Laser Cannon ×2" hidden="false" targetId="c4b0-9b6e-ab59-04d5" type="profile" />
+        <infoLink id="2b12-203b-8c6e-187b" name="Heavy Proton Torpedo ×2" hidden="false" targetId="7a48-ce71-61b5-8d13" type="profile" />
+        <infoLink id="7ffd-0e9b-2084-55af" name="Devastating (2)" hidden="false" targetId="c323-4bc6-a5ce-ed92" type="rule" />
+        <infoLink id="3d47-b336-6a83-2177" name="Ordnance" hidden="false" targetId="6b99-7788-825e-9b2b" type="rule" />
+        <infoLink id="59bb-c5b4-90d4-fca1" name="Reload" hidden="false" targetId="2c41-62dc-59a1-c293" type="rule" />
+      </infoLinks>
+      <rules>
+        <rule id="379a-d9eb-1582-2190" name="Fixed armament" hidden="false">
+          <description>Laser Cannon ×2; Heavy Proton Torpedo ×2. Firing arcs unspecified.</description>
+        </rule>
+        <rule id="280d-bda5-bb6a-fd75" name="Strategic travel" hidden="false">
+          <description>May travel independently along hyperlanes.</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="df0d-0b09-049b-9607" name="A-Wing Squadron" hidden="false" collective="false" type="unit" import="true">
+      <costs>
+        <cost name="Credits" typeId="5a6f-5c66-b6e4-1b1e" value="35" />
+      </costs>
+      <categoryLinks>
+        <categoryLink id="1dbf-c02a-ad71-2b00" name="Squadron" targetId="5d84-1931-7f10-da7d" primary="true" />
+      </categoryLinks>
+      <profiles>
+        <profile id="19c5-45eb-7075-100d" name="A-Wing Squadron" hidden="false" typeId="8a9a-7c4a-9173-30ea" typeName="Squadron">
+          <characteristics>
+            <characteristic name="BS" typeId="c27c-6e05-abb2-e4a3">3+</characteristic>
+            <characteristic name="M" typeId="0276-3b84-06bd-6fcb">22"</characteristic>
+            <characteristic name="AV" typeId="0b6c-6226-9918-eadb">5</characteristic>
+            <characteristic name="Turn" typeId="b744-ce00-366b-9123">360°</characteristic>
+            <characteristic name="S" typeId="4b82-8e07-5ec0-e40f">1</characteristic>
+            <characteristic name="HP" typeId="24af-4f6a-7d0a-0fc5">3</characteristic>
+            <characteristic name="Hangar slots used" typeId="9b22-c2d8-6ae4-2992">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="2503-7bc0-0043-1650" name="Laser Cannon ×3" hidden="false" targetId="c4b0-9b6e-ab59-04d5" type="profile" />
+        <infoLink id="f6c0-7658-3985-a816" name="Concussion Missile ×1" hidden="false" targetId="b98e-f9e9-21ec-4b12" type="profile" />
+        <infoLink id="cc6f-166a-26ee-7022" name="Ordnance" hidden="false" targetId="6b99-7788-825e-9b2b" type="rule" />
+      </infoLinks>
+      <rules>
+        <rule id="818c-253b-3fcc-5fba" name="Fixed armament" hidden="false">
+          <description>Laser Cannon ×3; Concussion Missile ×1. Firing arcs unspecified.</description>
+        </rule>
+        <rule id="e256-ae03-7515-dd8b" name="Strategic travel" hidden="false">
+          <description>May travel independently along hyperlanes.</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+  </selectionEntries>
+</catalogue>
